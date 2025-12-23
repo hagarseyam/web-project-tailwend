@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sign In - Travelo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-[#DAEDF3] min-h-screen flex flex-col">
+
+  
+   <nav class="w-full bg-white shadow-md py-4 px-6 flex items-center justify-between">
+        
+       
+       <div >
+    <h1 class="text-5xl font-bold text-[rgb(18,45,88)] hover:text-[rgb(20,155,170)]">
+        <a class="no-underline " href="home.html">Travelo </a>
+        <i class="fa-solid fa-plane text-[rgb(18,45,88)] text-[40px] hover:text-[rgb(20,155,170)]"></i>
+    </h1>
+</div>
+
+
+       
+        <ul class="flex gap-10 text-lg font-medium text-[rgb(18,45,88)]">
+    <li><a href="index.html" class="hover:text-[rgb(20,155,170)]">Home</a></li>
+   <li><a href="#about" class="hover:text-[rgb(20,155,170)]">About Us</a></li>
+    <li><a href="bookings.html" class="hover:text-[rgb(20,155,170)]">Bookings</a></li>
+    <li><a href="#contact" class="hover:text-[rgb(20,155,170)]">Contact Us</a></li>
+</ul>
+
+    </nav>   
+
+ 
+  <div class="flex-1 flex items-center justify-center">
+    <div class="max-w-md w-full bg-white rounded-xl shadow-lg p-10">
+      <h1 class="text-center text-3xl font-semibold text-[#103663] mb-8">Sign In</h1>
+
+      <form class="space-y-5 flex flex-col">
+        <div>
+          <label class="block text-sm text-[#103663] mb-2">Email</label>
+          <input type="email" placeholder="example@email.com"
+            class="w-full p-3 border border-[#103663] rounded-md text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#0f4c75]" />
+        </div>
+
+        <div>
+          <label class="block text-sm text-[#103663] mb-2">Password</label>
+          <input type="password" placeholder="****"
+            class="w-full p-3 border border-[#103663] rounded-md text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#0f4c75]" />
+        </div>
+
+        <button type="submit"
+          class="w-full bg-[#103663] text-white py-3 rounded-md font-medium hover:bg-[#0b274a] transition-colors">
+          Login
+        </button>
+
+        <p class="text-center text-sm mt-3">
+          <a href="#" class="text-[#3282b8] hover:underline">Forgot Password?</a>
+          <span class="mx-2 text-gray-400">|</span>
+          <a href="#" class="text-[#3282b8] hover:underline">Create New Account</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

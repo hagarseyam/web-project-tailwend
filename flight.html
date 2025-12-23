@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flight Booking</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+      @layer utilities {
+        @keyframes fly-reverse {
+          0%   { transform: translateX(120vw) translateY(0); opacity: 0; }
+          10%  { opacity: 1; }
+          50%  { transform: translateX(50vw) translateY(-10px); opacity: 1; }
+          100% { transform: translateX(-120%) translateY(0); opacity: 0; }
+        }
+        .animate-fly-reverse {
+          animation: fly-reverse 4s linear infinite;
+        }
+        .delay-0 { animation-delay: 0s; }
+        .delay-1 { animation-delay: 0.3s; }
+        .delay-2 { animation-delay: 0.6s; }
+      }
+    </style>
+  </head>
+  <body class="flex flex-col gap-5 font-cairo">
+
+   
+    <nav class="w-full bg-white shadow-md py-4 px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0">
+      <h1 class="text-4xl md:text-5xl font-bold text-[rgb(18,45,88)] hover:text-[rgb(20,155,170)] flex items-center gap-2">
+        <a href="home.html" class="no-underline cursor-pointer">Travelo</a>
+        <i class="fa-solid fa-plane text-[30px] md:text-[40px]"></i>
+      </h1>
+      <ul class="flex flex-wrap justify-center md:justify-end gap-6 text-lg font-medium text-[rgb(18,45,88)]">
+        <li><a href="index.html" class="hover:text-[rgb(20,155,170)]">Home</a></li>
+        <li><a href="#about" class="hover:text-[rgb(20,155,170)]">About Us</a></li>
+        <li><a href="bookings.html" class="hover:text-[rgb(20,155,170)]">Bookings</a></li>
+        <li><a href="#contact" class="hover:text-[rgb(20,155,170)]">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    
+    <div class="relative h-64 md:h-80 bg-gradient-to-b from-[#0b274a] to-[#103663] rounded-bl-[40px] text-white p-4 md:p-6 overflow-hidden flex flex-col justify-end">
+      <img src="images/photo_2025-11-24_22-07-07.jpg" class="absolute inset-0 w-full h-full object-cover opacity-25">
+      <div class="flex justify-center items-end space-x-5 h-48 gap-4"></div>
+        <h2 class="text-3xl md:text-6xl font-bold text-center animate-pulse">Book Your Flight</h2>
+        <img src="images/—Pngtree—beautiful white airplane illustration_4738343.png" 
+             class="w-36 md:w-60 h-24 md:h-40 animate-fly-reverse" />
+      </div>
+    </div>
+
+    
+    <div class="bg-[#DAEDF3] rounded-full w-[280px] md:w-[300px] h-[50px] mx-auto flex justify-center shadow-lg gap-4 md:gap-20 mt-4">
+      <button class="bg-[#103663] text-white rounded-full w-[120px] md:w-[120px] font-bold text-sm md:text-lg hover:bg-[#DAEDF3] hover:text-[#0b274a] hover:scale-105 transition-transform duration-300">Round Trip</button>
+      <button class="bg-[#DAEDF3] text-[#0b274a] rounded-full w-[120px] md:w-[120px] font-bold text-sm md:text-lg hover:bg-[#103663] hover:text-white hover:scale-105 transition-transform duration-300">One Way</button>
+    </div>
+
+   
+   <div class="mx-10 flex flex-col justify-between"> <label for="from" class="block text-lg font-bold text-gray-700">From</label>
+     <div class="flex items-center gap-2 bg-[#DAEDF3] rounded-md shadow-sm p-2">
+       <i class="fa-solid fa-plane-departure"></i>
+        <select id="from" name="from" class="block w-full rounded-md bg-[#DAEDF3] shadow-sm"> 
+          <option>Palestine</option>
+           <option>Egypt</option> 
+           <option>Chicago</option> 
+           <option>Suadi Arabia</option>
+            <option>Italy</option> 
+            <option>Japan</option> 
+            <option>India</option>
+             <option>Brazil</option>
+              <option>Jordon</option>
+               <option>New York</option> 
+               <option>Los Angeles</option> 
+              </select>
+             </div> 
+             <label for="to" class="block font-bold text-lg text-gray-700">To</label>
+              <div class="flex items-center gap-2 bg-[#DAEDF3] rounded-md shadow-sm p-2">
+                 <i class="fa-solid fa-plane-arrival"></i>
+                  <select id="to" name="to" class="block w-full rounded-md bg-[#DAEDF3] shadow-sm"> 
+                    <option>Egypt</option>
+                     <option>Palestine</option> 
+                     <option>Chicago</option> 
+                     <option>Suadi Arabia</option> 
+                     <option>Italy</option> 
+                     <option>Japan</option> 
+                     <option>India</option>
+                      <option>Brazil</option>
+                       <option>Jordon</option>
+                        <option>New York</option> 
+                        <option>Los Angeles</option>
+                       </select> </div> <div class="flex justify-between gap-5"> 
+                        <div class="flex flex-col w-full"> 
+                          <label for="departure" class="block font-bold text-lg text-gray-700">Departure</label>
+                           <input type="date" id="departure" name="departure" class="block w-full rounded-md bg-[#DAEDF3] shadow-sm p-2">
+                           </div>
+                            <div class="flex flex-col w-full">
+                               <label for="return" class="block font-bold text-lg text-gray-700">Return</label> 
+                               <input type="date" id="return" name="return" class="block w-full rounded-md bg-[#DAEDF3] shadow-sm p-2">
+                               </div> 
+                              </div>
+                               <div class="flex justify-between gap-5">
+                                 <div class="flex flex-col w-full"> 
+                                  <label for="Passengers" class="block font-bold text-lg text-gray-700">Passengers</label> 
+                                  <input type="number" id="Passengers" name="Passengers" placeholder="Enter numbers of passengers" class="block w-full rounded-md bg-[#DAEDF3] shadow-sm p-2">
+                                 </div>
+                                  <div class="flex flex-col w-full">
+                                     <label for="class" class="block font-bold text-lg text-gray-700">Class</label> 
+                                     <select id="class" name="class" class="block w-full rounded-md bg-[#DAEDF3] shadow-sm p-2">
+                                       <option>Economy</option> 
+                                       <option>Business</option>
+                                        <option>First Class</option> 
+                                      </select> 
+                                    </div>
+                                   </div>
+
+      <button type="submit" class="bg-[#103663] text-white rounded-xl px-6 py-3 mt-4 font-bold text-lg hover:bg-[#0b274a] hover:scale-95 hover:shadow-lg transition-all duration-600 w-full">
+        Book Now</button>
+    </div>
+
+ 
+    <footer class="bg-[rgb(18,45,88)] text-white py-12 mt-10">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="space-y-4" id="about">
+          <h2 class="text-2xl font-bold hover:text-teal-400">Travelo– About Us ✈️</h2>
+          <p class="text-gray-300 leading-relaxed">Travelo is a modern travel agency dedicated to making every trip simple, comfortable, and unforgettable. We offer flight booking, hotel reservations, and customized travel packages.</p>
+          <p class="text-gray-300 leading-relaxed">🎯 Our Mission: To make travel simple, accessible, and inspiring for everyone.</p>
+          <p class="text-gray-300 leading-relaxed">🌍 Our Vision: To become a leading travel company globally.</p>
+        </div>
+
+        <div class="space-y-4">
+          <h2 class="text-2xl font-bold hover:text-teal-400">Quick Links</h2>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-teal-400">Home</a></li>
+            <li><a href="bookings.html" class="hover:text-teal-400">Bookings</a></li>
+            <li><a href="#about" class="hover:text-teal-400">About</a></li>
+            <li><a href="#contact" class="hover:text-teal-400">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-4">
+          <h2 class="text-2xl font-bold hover:text-teal-400">Contact Us</h2>
+          <p id="contact" class="text-gray-300 whitespace-pre-line leading-relaxed hover:text-teal-400">
+123 Flavor Street
+Taste City, TC 12345
+Phone: (555) 123-4567
+Email: info@travelo.com
+          </p>
+          <div class="flex space-x-4 mt-2 text-xl">
+                <a href="https://www.facebook.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+      </div>
+      <p class="text-center text-gray-400 mt-10 hover:text-teal-400">© 2025 Travelo. All rights reserved.</p>
+     <div class="text-center text-gray-400 font-bold "> <p>Made with <span class="text-red-500 text-1xl  md:text-2xl font-bold">❤️</span> by Hagar, Mariam and Nouran</p></div>
+    </footer>
+
+  </body>
+</html>

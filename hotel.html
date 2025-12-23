@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Your Hotel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="flex flex-col gap-5">
+
+    <nav class="w-full bg-white shadow-md py-4 px-6 flex items-center justify-between">
+        
+       
+       <div >
+    <h1 class="text-5xl font-bold text-[rgb(18,45,88)] hover:text-[rgb(20,155,170)]">
+        <a class="no-underline " href="home.html">Travelo </a>
+        <i class="fa-solid fa-plane text-[rgb(18,45,88)] text-[40px] hover:text-[rgb(20,155,170)]"></i>
+    </h1>
+</div>
+
+
+       
+        <ul class="flex gap-10 text-lg font-medium text-[rgb(18,45,88)]">
+    <li><a href="index.html" class="hover:text-[rgb(20,155,170)]">Home</a></li>
+    <li><a href="#about" class="hover:text-[rgb(20,155,170)]">About Us</a></li>
+    <li><a href="bookings.html" class="hover:text-[rgb(20,155,170)]">Bookings</a></li>
+    <li><a href="#contact" class="hover:text-[rgb(20,155,170)]">Contact Us</a></li>
+</ul>
+
+    </nav>
+   
+  <div class="relative h-80 bg-gradient-to-b from-[#0b274a] to-[#103663] rounded-bl-[40px] text-white p-6 overflow-hidden">
+    <div class="absolute inset-0 opacity-25 bg-cover w-full bg-center">
+      <img src="images/photo_2025-11-25_12-02-12.jpg" class="absolute inset-0 w-full h-full object-cover" alt="Hotel background" />
+    </div>
+    <div class="flex justify-center items-end space-x-5 h-48 gap-4">
+      <h2 class="relative text-6xl font-bold bottom-7 left-2 opacity-70">Book Your Hotel</h2>
+       
+    </div>
+  </div>
+
+   
+  <div class="bg-[#DAEDF3] rounded-full w-[300px] h-[50px] mx-auto flex justify-center  shadow-lg gap-20  ">
+      <button class="bg-[#103663] rounded-full transition-all text-white w-[120px] duration-600 font-bold font-cairo text-lg hover:bg-[#DAEDF3] hover:text-[#0b274a]  hover:scale-102 hover:shadow-lg hover:w-[100px]">
+     Standard
+      </button>
+      <button class="bg-[#DAEDF3] rounded-full transition-all text-[#0b274a] duration-600 font-bold font-cairo text-lg hover:bg-[#103663] hover:text-white  hover:scale-102 hover:shadow-lg hover:w-[110px] ">
+      Suite
+      </button>
+      </div>
+
+ 
+  <div class="mx-10 flex flex-col justify-between">
+    <label class="block text-lg font-bold text-gray-700">Destination</label>
+    <div class="flex items-center gap-2 bg-[#DAEDF3] rounded-md shadow-sm p-2">
+      <i class="fa-solid fa-location-dot"></i>
+      <input type="text" placeholder="Sharm El-Sheikh" class="w-full bg-[#DAEDF3] rounded-md p-2" />
+    </div>
+
+    <div class="flex justify-between gap-5 mt-4">
+      <div class="flex flex-col w-full">
+        <label class="block font-bold text-lg text-gray-700">Check-in</label>
+        <input type="date" class="w-full rounded-md bg-[#DAEDF3] shadow-sm p-2" />
+      </div>
+      <div class="flex flex-col w-full">
+        <label class="block font-bold text-lg text-gray-700">Check-out</label>
+        <input type="date" class="w-full rounded-md bg-[#DAEDF3] shadow-sm p-2" />
+      </div>
+    </div>
+
+    <div class="flex justify-between gap-5 mt-4">
+      <div class="flex flex-col w-full">
+        <label class="block font-bold text-lg text-gray-700">Guests</label>
+        <input type="number" placeholder="2" class="w-full rounded-md bg-[#DAEDF3] shadow-sm p-2" />
+      </div>
+      <div class="flex flex-col w-full">
+        <label class="block font-bold text-lg text-gray-700">Room Type</label>
+        <select class="w-full rounded-md bg-[#DAEDF3] shadow-sm p-2">
+          <option>Standard</option>
+          <option>Deluxe</option>
+          <option>Suite</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <label class="block font-bold text-lg text-gray-700">Name</label>
+      <input type="text" placeholder="Enter your full name" class="w-full rounded-md bg-[#DAEDF3] shadow-sm p-2" />
+    </div>
+
+     
+     
+      <button type="submit" class="bg-[#103663] text-white rounded-xl px-6 py-3 mt-4 font-bold text-lg hover:bg-[#0b274a] hover:scale-95 hover:shadow-lg transition-all duration-600 w-full">
+        Book Now</button>
+  </div>
+  <footer class="bg-[rgb(18,45,88)] text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+        
+       
+        <div class="space-y-4" id="about">
+            <h2 class="text-2xl font-bold hover:text-teal-400">Travelo– About Us ✈️</h2>
+            <p class="text-gray-300 leading-relaxed">
+               Travelo is a modern travel agency dedicated to making every trip simple, comfortable, and unforgettable.
+We offer flight booking, hotel reservations, and customized travel packages designed to fit every traveler’s needs.
+
+With trusted global partners and a passionate team, we ensure smooth planning, great prices, and a travel experience you’ll always remember.
+            </p>
+            <p class="text-gray-300 leading-relaxed"> 🎯 Our Mission
+
+To make travel simple, accessible, and inspiring for everyone.</p>
+  <p class="text-gray-300 leading-relaxed">
+🌍 Our Vision
+
+To become one of the leading travel companies globally, bringing people closer to the world through exceptional travel experiences.</p>
+        </div>
+
+        
+       <div class="space-y-4">
+            <h2 class="text-2xl font-bold hover:text-teal-400">Quick Links</h2>
+            <ul class="space-y-2">
+                <li><a href="index.html" class="hover:text-teal-400">Home</a></li>
+                <li><a href="bookings.html" class="hover:text-teal-400">Bookings</a></li>
+                <li><a href="#about" class="hover:text-teal-400">About</a></li>
+                <li><a href="#contact" class="hover:text-teal-400">Contact</a></li>
+            </ul>
+        </div>
+
+        
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold hover:text-teal-400">Contact Us</h2>
+            <p id="contact" class="text-gray-300 whitespace-pre-line leading-relaxed hover:text-teal-400">
+123 Flavor Street
+Taste City, TC 12345
+Phone: (555) 123-4567
+Email: info@travelo.com
+            </p>
+            <div class="flex space-x-4 mt-2 text-xl">
+                <a href="https://www.facebook.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <p class="text-center text-gray-400 mt-10 hover:text-teal-400">© 2025 Travelo. All rights reserved.</p>
+       <div class="text-center text-gray-400 font-bold "> <p>Made with <span class="text-red-500 text-1xl  md:text-2xl font-bold">❤️</span> by Hagar, Mariam and Nouran</p></div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Rental Booking</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="flex flex-col gap-5 font-sans m-0 p-0">
+
+ <nav class="w-full bg-white shadow-md py-4 px-6 flex flex-col md:flex-row items-center justify-between gap-4 md:gap-0">
+       <div>
+          <h1 class="text-4xl md:text-5xl font-bold text-[rgb(18,45,88)] hover:text-[rgb(20,155,170)]">
+              <a class="no-underline" href="home.html">Travelo </a>
+              <i class="fa-solid fa-plane text-[rgb(18,45,88)] text-3xl md:text-[40px] hover:text-[rgb(20,155,170)]"></i>
+          </h1>
+       </div>
+       
+       <ul class="flex flex-col md:flex-row gap-4 md:gap-10 text-lg font-medium text-[rgb(18,45,88)]">
+          <li><a href="index.html" class="hover:text-[rgb(20,155,170)]">Home</a></li>
+          <li><a href="#about" class="hover:text-[rgb(20,155,170)]">About Us</a></li>
+          <li><a href="bookings.html" class="hover:text-[rgb(20,155,170)]">Bookings</a></li>
+          <li><a href="#contact" class="hover:text-[rgb(20,155,170)]">Contact Us</a></li>
+       </ul>
+</nav> 
+
+<div class="relative h-64 md:h-80 bg-gradient-to-b from-[#0b274a] to-[#103663] rounded-bl-[40px] text-white p-6 overflow-hidden">
+    <div class="absolute inset-0 opacity-25 bg-cover w-full bg-center">
+        <img src="images/download (25).jpeg" class="absolute inset-0 w-full h-full object-cover">
+    </div>
+    <div class="flex justify-center items-end space-x-5 h-48 gap-4">
+        <h2 class="relative text-3xl md:text-6xl font-bold bottom-7 left-2 opacity-70">
+            <i class="fa-solid fa-car text-white text-4xl md:text-[60px] hover:text-white"></i> Car Rental Booking
+        </h2>
+    </div>
+</div>
+
+<div class="bg-[#DAEDF3] rounded-full w-[90%] max-w-[300px] h-[50px] mx-auto flex justify-center shadow-lg gap-8 md:gap-20">
+      <button class="bg-[#103663] rounded-full transition-all text-white w-[110px] md:w-[120px] duration-600 font-bold font-cairo text-sm md:text-lg hover:bg-[#DAEDF3] hover:text-[#0b274a] hover:scale-102 hover:shadow-lg hover:w-[100px]">
+      With Driver
+      </button>
+      <button class="bg-[#DAEDF3] rounded-full transition-all text-[#0b274a] duration-600 font-bold font-cairo text-sm md:text-lg hover:bg-[#103663] hover:text-white hover:scale-102 hover:shadow-lg hover:w-[110px] ">
+      Self Drive
+      </button>
+</div>
+
+<div class="mx-4 md:mx-10 flex flex-col gap-3">
+
+    <label class="font-bold text-lg text-gray-700">Pick-up Location</label>
+    <div class="flex items-center gap-2 bg-[#DAEDF3] rounded-md shadow-sm p-2">
+        <i class="fa-solid fa-location-dot"></i>
+        <select class="w-full bg-[#DAEDF3]">
+            <option>Cairo</option>
+            <option>Alexandria</option>
+            <option>Giza</option>
+            <option>Dubai</option>
+            <option>Riyadh</option>
+            <option>Doha</option>
+        </select>
+    </div>
+
+    <label class="font-bold text-lg text-gray-700">Drop-off Location</label>
+    <div class="flex items-center gap-2 bg-[#DAEDF3] rounded-md shadow-sm p-2">
+        <i class="fa-solid fa-location-crosshairs"></i>
+        <select class="w-full bg-[#DAEDF3]">
+            <option>Cairo</option>
+            <option>Alexandria</option>
+            <option>Giza</option>
+            <option>Dubai</option>
+            <option>Riyadh</option>
+            <option>Doha</option>
+        </select>
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between gap-4 md:gap-5">
+        <div class="flex flex-col w-full">
+            <label class="font-bold text-lg text-gray-700">Pick-up Date</label>
+            <input type="date" class="bg-[#DAEDF3] rounded-md shadow-sm p-2">
+        </div>
+        <div class="flex flex-col w-full">
+            <label class="font-bold text-lg text-gray-700">Return Date</label>
+            <input type="date" class="bg-[#DAEDF3] rounded-md shadow-sm p-2">
+        </div>
+    </div>
+
+    <div>
+        <label class="font-bold text-lg text-gray-700">Number of Passengers</label>
+        <input type="number" placeholder="Enter number" class="w-full bg-[#DAEDF3] rounded-md shadow-sm p-2">
+    </div>
+
+    <div>
+        <label class="font-bold text-lg text-gray-700">Car Type</label>
+        <select class="w-full bg-[#DAEDF3] rounded-md shadow-sm p-2">
+            <option>Economy</option>
+            <option>SUV</option>
+            <option>Luxury</option>
+            <option>Sports</option>
+            <option>Family Van</option>
+        </select>
+    </div>
+
+     <button type="submit" class="bg-[#103663] text-white rounded-xl px-6 py-3 mt-4 font-bold text-lg hover:bg-[#0b274a] hover:scale-95 hover:shadow-lg transition-all duration-600 w-full">
+        Rent Now</button>
+</div>
+
+<iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d55202.449160656564!2d31.224300918633593!3d30.04441958976126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c5e27b57bb%3A0x620f6f3ac92a05e1!2z2YXYsdmD2LIg2KfZhNio2K0!5e0!3m2!1sar!2seg!4v1700000000000" 
+  width="100%" 
+  height="350" 
+  class="my-6 md:my-10"
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy">
+</iframe>
+<!-- <img src="images/Screenshot (353).png" class="w-full h-60 "/> -->
+
+<footer class="bg-[rgb(18,45,88)] text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="space-y-4" id="about">
+            <h2 class="text-2xl font-bold hover:text-teal-400">Travelo– About Us ✈️</h2>
+            <p class="text-gray-300 leading-relaxed">
+               Travelo is a modern travel agency dedicated to making every trip simple, comfortable, and unforgettable.
+            </p>
+            <p class="text-gray-300 leading-relaxed"> 🎯 Our Mission
+
+To make travel simple, accessible, and inspiring for everyone.</p>
+            <p class="text-gray-300 leading-relaxed">
+🌍 Our Vision
+
+To become one of the leading travel companies globally, bringing people closer to the world through exceptional travel experiences.</p>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold hover:text-teal-400">Quick Links</h2>
+            <ul class="space-y-2">
+                <li><a href="index.html" class="hover:text-teal-400">Home</a></li>
+                <li><a href="bookings.html" class="hover:text-teal-400">Bookings</a></li>
+                <li><a href="#about" class="hover:text-teal-400">About</a></li>
+                <li><a href="#contact" class="hover:text-teal-400">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="space-y-4">
+            <h2 class="text-2xl font-bold hover:text-teal-400">Contact Us</h2>
+            <p id="contact" class="text-gray-300 whitespace-pre-line leading-relaxed hover:text-teal-400">
+123 Flavor Street
+Taste City, TC 12345
+Phone: (555) 123-4567
+Email: info@travelo.com
+            </p>
+            <div class="flex space-x-4 mt-2 text-xl">
+                <a href="https://www.facebook.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank" class="hover:text-teal-400"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <p class="text-center text-gray-400 mt-10 hover:text-teal-400">© 2025 Travelo. All rights reserved.</p>
+       <div class="text-center text-gray-400 font-bold "> <p>Made with <span class="text-red-500 text-1xl  md:text-2xl font-bold">❤️</span> by Hagar, Mariam and Nouran</p></div>
+</footer>
+
+</body>
+</html>
